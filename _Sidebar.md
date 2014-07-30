@@ -1,6 +1,6 @@
 [Home](Home)  
 [Description](Description)  
-[Downloads](Downloads)  
+[Download](Download)  
 [Tutorial](Tutorial)  
 [News](News)  
 [Changes](Changes)  
