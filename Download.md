@@ -1,4 +1,3 @@
-
 | _**Under construction...**_ |
 -------------------------------
 
@@ -9,7 +8,7 @@
 > _**Requires [Module Manager](http://forum.kerbalspaceprogram.com/threads/55219) from sarbian, originally created by ialdabaoth.**_
 
 Curse: http://www.curse.com/ksp-mods/kerbal/221022-tac-life-support  
-Alternate: http://github.com/taraniselsu/TacLifeSupport/releases/latest
+Alternate: http://github.com/taraniselsu/TacLifeSupport/releases
 
 Source code available on [GitHub](https://github.com/taraniselsu/TacLifeSupport)
 
