@@ -1,4 +1,3 @@
-
 | _**Under construction...**_ |
 -------------------------------
 
@@ -18,6 +17,8 @@ _["Help me, help you."](http://www.youtube.com/watch?v=AGt5f70K02Q#t=23)_
   - **Windows**: See {KSP}\KSP_Data\output_log.txt
   - **Mac OSX**: Open Console, on the left side of the window there is a menu that says 'files'. Scroll down the list and find the Unity drop down, under Unity there will be Player.log. Aka Files>~/Library/Logs>Unity>Player.log
   - **Linux**: See ~/.config/unity3d/Squad/Kerbal Space Program/Player.log
+
+  _Ignore the entry about "The expected exception is still happening when adding the Life Support part module to the EVA". As it says, the base game is still throwing an exception but I am handling it and nothing bad is happening because of it. I left the log statement in so that I can remove my workaround as soon as Squad fixes the underlying issue in the base game._
 
 5. Please upload _**the entire log file**_ somewhere that I can get to it like [Dropbox](http://www.dropbox.com/) or [Pastebin](http://pastebin.com/). If you pick and choose parts of it, you risk not giving me all of the information that I need to help you.
 
