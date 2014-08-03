@@ -1,4 +1,3 @@
-
 | _**Under construction...**_ |
 -------------------------------
 
@@ -17,6 +16,7 @@
 - Most command pods come stocked with 12 hours (2 Kerbin days/0.5 Earth days) worth of resources.
 - When a Kerbal goes on EVA, the Kerbal takes 6 hours of each resource along in the EVA suit, taking from the pod the Kerbal was in.
 - Kerbals will not start requiring resources until the first time that you focus the vessel, or get close enough that it loads -- within the 2.4 km load distance. This includes Kerbals that you get a contract to rescue.
+- Consumption rates, masses, and volumes are based on real world values. You can see [all of my math if you want](https://docs.google.com/spreadsheet/ccc?key=0Aioc9ek3XAvwdGNsRlh3OVhlbTFBR3M4RW0zLUNTRFE&usp=sharing#gid=0).
 
 # Warnings
 - This mod intentionally kills Kerbals. Be aware.
@@ -39,7 +39,7 @@
 - [mossman's Brass Moustache Industrial supply -- Air and Water filter parts](http://forum.kerbalspaceprogram.com/threads/69212)
 - [Universal Storage](http://forum.kerbalspaceprogram.com/threads/75129) by New Horizons and Strana Mechty Engineering
 - [Better RoveMates](http://forum.kerbalspaceprogram.com/threads/75873) by Codey737
-- that new one!!!!!
+- [R.R. Dynamics Inc. TAC containers](http://forum.kerbalspaceprogram.com/threads/85147) by Sentmassen
 
 ### Greenhouses
 - [BioMass - Renewable Bio Fuel Modules](http://forum.kerbalspaceprogram.com/threads/53009)
