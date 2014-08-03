@@ -1,4 +1,3 @@
-
 | _**Under construction...**_ |
 -------------------------------
 
@@ -11,7 +10,7 @@
 - Kerbals produce waste resources: Carbon Dioxide, Waste, and Waste Water. Currently Carbon Dioxide can be recycled into Oxygen, and Waste Water can be recycled into clean Water. Also can filter Oxygen out of IntakeAir, or split Water into Oxygen and Waste (hydrogen). A greenhouse part that allows growing Food is planned, but is not included yet.
 - Filling up with waste resources (Carbon Dioxide, Waste, Waste Water) has no effect. Any excess is dumped overboard, and you lose the opportunity to convert them back into good resources.
 
-Read the [full description here](Description).
+Read the [full description](Description).
 
 ## Download the latest version
 Available on the [Download](Download) page. Read about the [recent changes](Changes).
