@@ -1,1 +1,25 @@
-Coming soon...
+
+| _**Under construction...**_ |
+-------------------------------
+
+If you are running into any issues with TAC Life Support, or Kerbal Space Program is crashing, please read the following:
+
+_["Help me, help you."](http://www.youtube.com/watch?v=AGt5f70K02Q#t=23)_
+
+1. The first step is double check that you have installed everything correctly. See the [Installation Tutorial](Tutorial), and pay particular attention to Step 5 where it talks about where the files should be located. Do not move anything or rename directories. All files need to be in those _**exact**_ paths.
+
+2. If you are upgrading from a previous version, you might try completely uninstalling this mod and reinstalling it. Sometimes files from a previous version are not overwritten and could cause problems in a newer version.
+
+3. Make sure that you have the latest version of every mod that you have installed. Sometimes problems have already been found and fixed.
+
+4. Review your log file, which will be named `output_log.txt` on Windows or `Player.log` on Mac or Linux. The one that I want is created as soon as the game is started, and is continually updated as it runs. The game does _**not**_ need to crash for it to be created.
+
+  To find your log file:  
+  - **Windows**: See {KSP}\KSP_Data\output_log.txt
+  - **Mac OSX**: Open Console, on the left side of the window there is a menu that says 'files'. Scroll down the list and find the Unity drop down, under Unity there will be Player.log. Aka Files>~/Library/Logs>Unity>Player.log
+  - **Linux**: See ~/.config/unity3d/Squad/Kerbal Space Program/Player.log
+
+5. Please upload _**the entire log file**_ somewhere that I can get to it like [Dropbox](http://www.dropbox.com/) or [Pastebin](http://pastebin.com/). If you pick and choose parts of it, you risk not giving me all of the information that I need to help you.
+
+6. Create a separate install of KSP with only TAC Life Support and Module Manager, or with those and the other mod that you suspect is causing compatibility issues. See if the problem still happens. Upload the entire log file from there.
+

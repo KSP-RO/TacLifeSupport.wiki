@@ -1,1 +1,28 @@
-Coming soon...
+
+| _**Under construction...**_ |
+-------------------------------
+
+# Download
+
+> ### _Important!_
+> _**Make sure you backup your save before installing this mod. I take no responsibility for anything that might go wrong. This mod intentionally kills Kerbals. Be aware.**_  
+> _**Requires [Module Manager](http://forum.kerbalspaceprogram.com/threads/55219) from sarbian, originally created by ialdabaoth.**_
+
+Curse: http://www.curse.com/ksp-mods/kerbal/221022-tac-life-support  
+Alternate: http://github.com/taraniselsu/TacLifeSupport/releases/latest
+
+Source code available on [GitHub](https://github.com/taraniselsu/TacLifeSupport)
+
+## Upgrading from previous versions
+
+### Version 0.8 or before
+1. Any existing ships will not have enough Food, Water, and especially Oxygen because version 0.9 changed the definition of a "unit" to mean "1 liter" instead of "1 day".
+
+  Possible work-arounds:  
+  a. Disable the mod for that save and send some supplies to your vessel(s), making sure that they have enough to last before re-enabling.  
+  b. Edit your save file to change the amount of resources on the vessel(s).
+
+2. Make sure that you delete the {KSP}/GameData/ThunderAerospace/TacLifeSupport/StockPartChanges.cfg and {KSP}/GameData/ThunderAerospace/TacLifeSupport/PluginData/TacLifeSupport/LifeSupport.cfg file.
+
+### Version 0.2 or before
+Start a new save? It has been a really long time since this version was released.
