@@ -58,20 +58,6 @@
 *If you made something, or know of something, that you would like listed above, please contact me.
 There are no restrictions on making parts that contain the resources or the recycling modules used by this mod. Let me know if you made some or if you adapted other parts, and I will add a link above.*
 
-# Future plans
-- Add a setting that makes Kerbals hibernate instead of die when they go without resources for too long.
-- A Greenhouse part that allows growing Food.
-- Add to the App Launcher instead of the toolbar?
-- Give resources to the Kerbals that needs to be rescued, so they are not out of everything when you try to pick them up?
-
-### Kerbal stats
-- nutrition
-- hydration
-- sanity
-
-### Vessel stats
-- air quality (min of oxygen level and air toxicity[electric])
-
 
 [1] Please note: the Life Support Monitoring window does not account for recycling. The time remaining only reflects the resources that were on the vessel the last time it was loaded. It is not necessary for you to switch to the vessel to make the recyclers work, they will catch up the next time you do. For now, you will need to mentally keep track of when the resources would actually run out, or use the [Kerbal Alarm Clock](http://forum.kerbalspaceprogram.com/threads/24786) by TriggerAu and set an alarm.
 I also highly recommend the [KSP Alternate Resource Panel](http://forum.kerbalspaceprogram.com/threads/60227), also by TriggerAu, it can calculate the current net consumption rate and show the time remaining.
