@@ -10,6 +10,9 @@
 Curse: http://www.curse.com/ksp-mods/kerbal/221022-tac-life-support  
 Alternate: http://github.com/taraniselsu/TacLifeSupport/releases
 
+Please read the [Installation Tutorial](https://github.com/taraniselsu/TacLifeSupport/wiki/Tutorial#installation-tutorial)  
+Need some [help](Help)?
+
 Source code available on [GitHub](https://github.com/taraniselsu/TacLifeSupport)
 
 ## Upgrading from previous versions
