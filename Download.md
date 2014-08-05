@@ -24,7 +24,9 @@ Source code available on [GitHub](https://github.com/taraniselsu/TacLifeSupport)
   a. Disable the mod for that save and send some supplies to your vessel(s), making sure that they have enough to last before re-enabling.  
   b. Edit your save file to change the amount of resources on the vessel(s).
 
-2. Make sure that you delete the {KSP}/GameData/ThunderAerospace/TacLifeSupport/StockPartChanges.cfg and {KSP}/GameData/ThunderAerospace/TacLifeSupport/PluginData/TacLifeSupport/LifeSupport.cfg file.
+2. Make sure that you delete the {KSP}/GameData/ThunderAerospace/TacLifeSupport/StockPartChanges.cfg and {KSP}/GameData/ThunderAerospace/TacLifeSupport/PluginData/TacLifeSupport/LifeSupport.cfg file. Those files have the potential to cause a lot of problems and weirdness.
+
+3. Delete all texture files that end with .tga. Those were the old textures, and you will save some memory if you get rid of them.
 
 ### Version 0.2 or before
 Start a new save? It has been a really long time since this version was released.
