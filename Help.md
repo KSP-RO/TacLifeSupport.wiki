@@ -20,6 +20,8 @@ _["Help me, help you."](http://www.youtube.com/watch?v=AGt5f70K02Q#t=23)_
 
   _Ignore the entry about "The expected exception is still happening when adding the Life Support part module to the EVA". As it says, the base game is still throwing an exception but I am handling it and nothing bad is happening because of it. I left the log statement in so that I can remove my workaround as soon as Squad fixes the underlying issue in the base game._
 
+  You can also view the log while the game is running by pressing Alt+F2 or Alt+F12.
+
 5. Please upload _**the entire log file**_ somewhere that I can get to it like [Dropbox](http://www.dropbox.com/) or [Pastebin](http://pastebin.com/). If you pick and choose parts of it, you risk not giving me all of the information that I need to help you.
 
 6. Create a separate install of KSP with only TAC Life Support and Module Manager, or with those two and the other mod that you suspect is causing compatibility issues. See if the problem still happens. Upload the entire log file from there.
