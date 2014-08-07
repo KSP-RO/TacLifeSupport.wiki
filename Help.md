@@ -14,7 +14,8 @@ _["Help me, help you."](http://www.youtube.com/watch?v=AGt5f70K02Q#t=23)_
 4. Review your log file, which will be named `output_log.txt` on Windows or `Player.log` on Mac or Linux. The one that I want is created as soon as the game is started, and is continually updated as it runs. The game does _**not**_ need to crash for it to be created.
 
   To find your log file:  
-  - **Windows**: See {KSP}\KSP_Data\output_log.txt
+  - **Windows (32-bit)**: See {KSP}\KSP_Data\output_log.txt
+  - **Windows (64-bit)**: See {KSP}\KSP_x64_Data\output_log.txt
   - **Mac OSX**: Open Console, on the left side of the window there is a menu that says 'files'. Scroll down the list and find the Unity drop down, under Unity there will be Player.log. Aka Files>~/Library/Logs>Unity>Player.log
   - **Linux**: See ~/.config/unity3d/Squad/Kerbal Space Program/Player.log
 
