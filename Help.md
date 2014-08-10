@@ -23,6 +23,6 @@ _["Help me, help you."](http://www.youtube.com/watch?v=AGt5f70K02Q#t=23)_
 
   You can also view the log while the game is running by pressing Alt+F2 or Alt+F12.
 
-5. Please upload _**the entire log file**_ somewhere that I can get to it like [Dropbox](http://www.dropbox.com/) or [Pastebin](http://pastebin.com/). If you pick and choose parts of it, you risk not giving me all of the information that I need to help you.
+5. Please upload _**the entire log file**_ somewhere that I can get to it like [Dropbox](http://www.dropbox.com/),  [Pastebin](http://pastebin.com/) or [hastebin](http://hastebin.com/). If you pick and choose parts of it, you risk not giving me all of the information that I need to help you.
 
 6. Create a separate install of KSP with only TAC Life Support and Module Manager, or with those two and the other mod that you suspect is causing compatibility issues. See if the problem still happens. Upload the entire log file from there.
