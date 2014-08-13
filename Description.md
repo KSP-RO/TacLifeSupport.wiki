@@ -1,6 +1,3 @@
-| _**Under construction...**_ |
--------------------------------
-
 # Features
 #### Core Features
 - Kerbals require resources to survive, whether in a vessel or on EVA: Food, Water, Oxygen, Electricity (for air quality and climate control)
