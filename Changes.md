@@ -1,6 +1,13 @@
 
-| _**Under construction...**_ |
--------------------------------
+## Release v0.9.1
+Changes
+* Added support for the [KSP Add-on Version Checker (KSP-AVC)](http://forum.kerbalspaceprogram.com/threads/71488) and the [KSP-AVC plug-in](http://forum.kerbalspaceprogram.com/threads/79745)
+* Moved the OX-STAT earlier on the tech tree. _Justification: stock allows sending manned craft to the moons or other planets almost right away. Life Support severely limits that, mainly electricity requirements because supply containers are available in the Survivability node (tier 3)._
+* Added some logging to the InstallChecker. Should help when trying to debug people's installs.
+* Rescue Kerbals now start with resources. The first time a Rescue-mission Kerbal is encountered, it is given 10-90% of the normal resource amounts. That gives anywhere from 36 minutes to 5:24 hours to complete the rendezvous and get the Kerbal aboard. You will need to be careful that you do not get too close before you are ready.
+
+**Notice**  
+Now includes the [KSP Add-on Version Checker's MiniAVC](http://forum.kerbalspaceprogram.com/threads/79745). It does a GET request to [http://ksp-avc.cybutek.net/](http://ksp-avc.cybutek.net/) to find the latest release number. It is _**opt-in**_ and _**no information is sent**_ to the server. I recommend downloading the [full KSP-AVC Plugin](http://forum.kerbalspaceprogram.com/threads/79745) to get the most out of it. And encourage other mod authors to support it.
 
 ## Pre-release of v0.9 (pre4) [0.24]
 **Note: This release is not compatible with version 0.8 and before.**
