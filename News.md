@@ -1,6 +1,5 @@
-
-| _**Under construction...**_ |
--------------------------------
+## 24 August 2014
+- Release v0.9.1 is [now available](Download).
 
 ## 3 Aug 2014
 - Created a wiki! Trying to improve the documentation and help resources available.
