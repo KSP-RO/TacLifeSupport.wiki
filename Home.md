@@ -1,6 +1,3 @@
-| _**Under construction...**_ |
--------------------------------
-
 # Welcome to the Thunder Aerospace Corporation (TAC) Life Support wiki
 
 ## Features
