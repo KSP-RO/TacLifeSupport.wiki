@@ -1,6 +1,3 @@
-| _**Under construction...**_ |
--------------------------------
-
 # Download
 
 > ### _Important!_
