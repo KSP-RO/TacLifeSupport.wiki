@@ -1,7 +1,3 @@
-
-| _**Under construction...**_ |
--------------------------------
-
 # Installation Tutorial
 
 This tutorial will walk you through installing the TAC Life Support mod and setting everything up so that it is ready to use.
