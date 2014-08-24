@@ -7,7 +7,7 @@
 - Filling up with waste resources (Carbon Dioxide, Waste, Waste Water) has no effect. Any excess is dumped overboard, and you lose the opportunity to convert them back into good resources.
 
 #### Additional Features
-- Includes a Life Support Monitoring window for watching resource levels and a countdown to when they might run out, even for far away vessels. [See note 1.](#Note-1)
+- Includes a Life Support Monitoring window for watching resource levels and a countdown to when they might run out, even for far away vessels. [See note 1.](#note-1)
 - Includes a Build Aid window for use in the editors (VAB and SPH) to help build vessels with enough resources.
 - Allows you to enable or disable the mod on a saved-game basis. No more uninstalling/reinstalling when switching between saved games.
 - Most command pods come stocked with 12 hours (2 Kerbin days/0.5 Earth days) worth of resources.
