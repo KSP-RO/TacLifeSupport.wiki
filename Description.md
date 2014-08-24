@@ -7,7 +7,7 @@
 - Filling up with waste resources (Carbon Dioxide, Waste, Waste Water) has no effect. Any excess is dumped overboard, and you lose the opportunity to convert them back into good resources.
 
 #### Additional Features
-- Includes a Life Support Monitoring window for watching resource levels and a countdown to when they might run out, even for far away vessels. [See note 1.](#1)
+- Includes a Life Support Monitoring window for watching resource levels and a countdown to when they might run out, even for far away vessels. [See note 1.](#Note 1)
 - Includes a Build Aid window for use in the editors (VAB and SPH) to help build vessels with enough resources.
 - Allows you to enable or disable the mod on a saved-game basis. No more uninstalling/reinstalling when switching between saved games.
 - Most command pods come stocked with 12 hours (2 Kerbin days/0.5 Earth days) worth of resources.
@@ -57,6 +57,8 @@
 *If you made something, or know of something, that you would like listed above, please contact me.
 There are no restrictions on making parts that contain the resources or the recycling modules used by this mod. Let me know if you made some or if you adapted other parts, and I will add a link above.*
 
-
-[1] Please note: the Life Support Monitoring window does not account for recycling. The time remaining only reflects the resources that were on the vessel the last time it was loaded. It is not necessary for you to switch to the vessel to make the recyclers work, they will catch up the next time you do. For now, you will need to mentally keep track of when the resources would actually run out, or use the [Kerbal Alarm Clock](http://forum.kerbalspaceprogram.com/threads/24786) by TriggerAu and set an alarm.
+  
+  
+##### Note 1
+The Life Support Monitoring window does not account for recycling. The time remaining only reflects the resources that were on the vessel the last time it was loaded. It is not necessary for you to switch to the vessel to make the recyclers work, they will catch up the next time you do. For now, you will need to mentally keep track of when the resources would actually run out, or use the [Kerbal Alarm Clock](http://forum.kerbalspaceprogram.com/threads/24786) by TriggerAu and set an alarm.
 I also highly recommend the [KSP Alternate Resource Panel](http://forum.kerbalspaceprogram.com/threads/60227), also by TriggerAu, it can calculate the current net consumption rate and show the time remaining.
