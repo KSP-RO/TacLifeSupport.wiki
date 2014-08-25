@@ -1,6 +1,3 @@
-| _**Under construction...**_ |
--------------------------------
-
 If you are running into any issues with TAC Life Support, or Kerbal Space Program is crashing, please read the following:
 
 _["Help me, help you."](http://www.youtube.com/watch?v=AGt5f70K02Q#t=23)_
