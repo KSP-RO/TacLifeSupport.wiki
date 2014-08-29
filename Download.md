@@ -7,6 +7,7 @@
 Curse: http://www.curse.com/ksp-mods/kerbal/221022-tac-life-support  
 Alternate: http://github.com/taraniselsu/TacLifeSupport/releases/latest
 
+_**Warning: I recommend a full delete and reinstall when upgrading from v0.9.1 and before.**_
 
 Please read the [Installation Tutorial](https://github.com/taraniselsu/TacLifeSupport/wiki/Tutorial#installation-tutorial).  Need some [help](Help)?
 
@@ -17,11 +18,13 @@ License: [CC BY-NC-SA 3.0](https://raw.githubusercontent.com/taraniselsu/TacFuel
 ## Upgrading from previous versions
 
 ### Version 0.9.1 or before
+_**Warning: I recommend a full delete and reinstall when upgrading from v0.9.1 and before.**_
+
 I changed the resource consumption rates, the amount of each resource in containers, and the cost and weight of the containers themselves. Any ships made with previous versions may have more or less resources than you expect, and their deltaV may have changed substantially.
 
-I recommend updating any old ship designs. You will also need to send resupply missions to existing vessels. Temporarily disable the mod if the changes made it so that you cannot get more supplies to vessels in time.
+_**You will need to switch to each vessel to update the times in the monitoring window.**_
 
-*You will need to switch to each vessel to update the times in the monitoring window.*
+I recommend updating any old ship designs. You will also need to send resupply missions to existing vessels. Temporarily disable the mod if the changes made it so that you cannot get more supplies to vessels in time.
 
 ### Version 0.8 or before
 1. Any existing ships will not have enough Food, Water, and especially Oxygen because version 0.9 changed the definition of a "unit" to mean "1 liter" instead of "1 day".
