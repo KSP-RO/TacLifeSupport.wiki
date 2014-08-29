@@ -52,6 +52,7 @@
 ### Other mods to use with TAC Life Support
 - [ModularFuelTanks (MFT)](http://forum.kerbalspaceprogram.com/threads/64117) or [RealFuels](http://forum.kerbalspaceprogram.com/threads/64118) - both allow resizing resource amounts within parts, so you could make a part that is 80% Food/10% Water/10% Oxygen or whatever.
 - [TweakScale](http://forum.kerbalspaceprogram.com/threads/80234) - allows you to resize the parts.
+- [Procedural Parts](http://forum.kerbalspaceprogram.com/threads/70676) - has parts that you can make any size you want.
 
 
 *If you made something, or know of something, that you would like listed above, please contact me.
