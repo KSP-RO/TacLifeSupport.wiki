@@ -1,3 +1,10 @@
+## Release v0.10
+Changes
+* Finished rebalancing and added costs. Note that all the consumption rates changed, and the amounts of resources in all vessels changed. Your ships may have more or less supplies, and may have more or less delta-V because the masses of all the containers and recyclers also changed.
+*  The InstallChecker now runs on the loading screen instead of waiting until the main menu. I also added more logging, and added checks for changes since 0.9.1.
+* Fixed issue with click-through in the Space Center and Editor scenes.
+
+**Warning**: I recommend a full delete and re-install when upgrading to this version.
 
 ## Release v0.9.1
 Changes
