@@ -1,7 +1,9 @@
+## 29 August 2014
+- Release v0.10 is [now available](Download).
+
 ## 24 August 2014
 - Release v0.9.1 is [now available](Download).
 
 ## 3 Aug 2014
 - Created a wiki! Trying to improve the documentation and help resources available.
 - Uploaded another pre-release version of 0.9 (pre #4). Hopefully it will help resolve some of the issues that people have been having.
-
