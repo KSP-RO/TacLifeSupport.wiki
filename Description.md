@@ -43,6 +43,7 @@
 ### Greenhouses
 - [BioMass - Renewable Bio Fuel Modules](http://forum.kerbalspaceprogram.com/threads/53009)
 - [USI Kolonization Systems (MKS/OKS)](http://forum.kerbalspaceprogram.com/threads/79588)
+- [MunSeeker Greenhouses](http://forum.kerbalspaceprogram.com/threads/84246)
 - ? I know that I am missing a lot...
 
 ### In-situ resource gathering
