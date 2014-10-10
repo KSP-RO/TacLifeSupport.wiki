@@ -2,6 +2,8 @@ If you are running into any issues with TAC Life Support, or Kerbal Space Progra
 
 _["Help me, help you."](http://www.youtube.com/watch?v=AGt5f70K02Q#t=23)_
 
+Also read the [[Official] How To Get Support](http://forum.kerbalspaceprogram.com/threads/92229) on the forums.
+
 1. The first step is double check that you have installed everything correctly. See the [Installation Tutorial](Tutorial), and pay particular attention to Step 5 where it talks about where the files should be located. Do not move anything or rename directories. All files need to be in those _**exact**_ paths.
 
 2. If you are upgrading from a previous version, you might try completely uninstalling this mod and reinstalling it. Sometimes files from a previous version are not overwritten and could cause problems in a newer version.
