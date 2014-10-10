@@ -4,7 +4,7 @@
 > _**Make sure you backup your save before installing this mod. I take no responsibility for anything that might go wrong. This mod intentionally kills Kerbals. Be aware.**_  
 > _**Requires [Module Manager](http://forum.kerbalspaceprogram.com/threads/55219) from sarbian, originally created by ialdabaoth.**_
 
-Curse: http://www.curse.com/ksp-mods/kerbal/221022-tac-life-support-v0-10-28aug  
+Curse: http://www.curse.com/ksp-mods/kerbal/221022-tac-life-support-v0-10-1-10oct  
 Alternate: http://github.com/taraniselsu/TacLifeSupport/releases/latest
 
 _**Warning: I recommend a full delete and reinstall when upgrading from v0.9.1 and before.**_
@@ -16,6 +16,8 @@ License: [CC BY-NC-SA 3.0](https://raw.githubusercontent.com/taraniselsu/TacFuel
 
 
 ## Upgrading from previous versions
+### Version 0.10
+No special instructions.
 
 ### Version 0.9.1 or before
 _**Warning: I recommend a full delete and reinstall when upgrading from v0.9.1 and before.**_
