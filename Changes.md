@@ -1,3 +1,9 @@
+## Release v0.10.1
+Changes
+* Recompiled for KSP 0.25: fixed Build Aid window and broken part sizes.
+* Updated part research costs to be more reasonable.
+* Updated to latest [MiniAVC](http://forum.kerbalspaceprogram.com/threads/79745)
+
 ## Release v0.10
 Changes
 * Finished rebalancing and added costs. Note that all the consumption rates changed, and the amounts of resources in all vessels changed. Your ships may have more or less supplies, and may have more or less delta-V because the masses of all the containers and recyclers also changed.
