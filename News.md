@@ -1,3 +1,6 @@
+## 10 October 2014
+- Release v0.10.1 is [now available](Download).
+
 ## 29 August 2014
 - Release v0.10 is [now available](Download).
 
