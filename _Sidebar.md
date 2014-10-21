@@ -4,4 +4,5 @@
 [Tutorial](Tutorial)  
 [News](News)  
 [Changes](Changes)  
-[Help](Help)
+[Help](Help)  
+[FAQ](FAQ)
