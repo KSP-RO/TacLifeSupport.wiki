@@ -28,8 +28,9 @@
 - Includes some inline containers and recyclers made by me, textured by [jfjohnny5](http://forum.kerbalspaceprogram.com/threads/40667?p=857201&viewfull=1#post857201).
 - Includes [Hex Can containers from Greys](http://forum.kerbalspaceprogram.com/threads/33754) with textures by [jfjohnny5](http://forum.kerbalspaceprogram.com/threads/40667?p=857201&viewfull=1#post857201).
 
-### Retextures
+### Retextures and tweaks
 - Other textures for the parts in the mod are available from [regex](http://forum.kerbalspaceprogram.com/threads/40667?p=692832&viewfull=1#post692832), [WafflesToo](http://forum.kerbalspaceprogram.com/threads/40667?p=818866&viewfull=1#post818866) and [thecoshman](http://forum.kerbalspaceprogram.com/threads/40667?p=856645&viewfull=1#post856645).
+- [TACLS Declutter by somnambulist](http://forum.kerbalspaceprogram.com/threads/40667?p=1519118&viewfull=1#post1519118) -- cuts the part list down to two tweakable, resizable containers.
 
 ### Parts made by others
 - eggrobin made [an Electrolyser and a Fuel Cell part](http://forum.kerbalspaceprogram.com/threads/40667?p=852345&viewfull=1#post852345)
