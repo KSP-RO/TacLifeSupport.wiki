@@ -4,7 +4,7 @@
 > _**Make sure you backup your save before installing this mod. I take no responsibility for anything that might go wrong. This mod intentionally kills Kerbals. Be aware.**_  
 > _**Requires [Module Manager](http://forum.kerbalspaceprogram.com/threads/55219) from sarbian, originally created by ialdabaoth.**_
 
-Curse: http://kerbal.curseforge.com/ksp-mods/221022-tac-life-support-v0-10-2-25jan  
+Curse: http://www.curse.com/ksp-mods/kerbal/221022-tac-life-support-v0-10-2-25jan  
 Alternate: http://github.com/taraniselsu/TacLifeSupport/releases/latest
 
 _**Warning: I recommend a full delete and reinstall when upgrading from v0.9.1 and before.**_
