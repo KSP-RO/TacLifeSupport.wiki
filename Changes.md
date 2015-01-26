@@ -1,3 +1,15 @@
+## Release v0.10.2
+Changes
+* Updated for KSP 0.90
+* Removed the "Allow Respawn" setting because it is available in the game settings now.
+* Used new Module Manager syntax to simplify the MM configs.
+* Added part tests for command pods. It makes sense to test life support systems in a variety of situations.
+* Added an MM compatibility config for the Community Tech Tree -- **by Kerbas-ad-astra**
+* Fixed the node sizes -- **by NoMrBond**
+* Fixed the node sizes for the MFT containers.
+
+**Warning**: has not been tested with ModularFuelTanks. Recent changes to MFT conflict with compatibility configs in this mod, so they _will probably not work together_.
+
 ## Release v0.10.1
 Changes
 * Recompiled for KSP 0.25: fixed Build Aid window and broken part sizes.
