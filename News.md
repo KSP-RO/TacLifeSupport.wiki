@@ -1,3 +1,9 @@
+## 2 May 2015
+- Release v0.11.1.20 is [now available](Download). Works with KSP 1.0.2.
+
+## 29 April 2015
+- Release v0.11.1 is [now available](Download). Works with KSP 1.0.
+
 ## 25 January 2015
 - Release v0.10.2 is [now available](Download).
 
