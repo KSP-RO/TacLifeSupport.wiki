@@ -1,3 +1,25 @@
+## Release v0.11.1.20
+Changes
+* Updated for 1.0.2. No changes needed.
+
+## Release v0.11.1
+Changes
+* Updated for KSP 1.0
+* staticPressure is now in kPa instead of atm
+* LifeSupportModule now implements IResourceConsumer so that all crewable parts properly show as consumers of life support supplies.
+* Added an hsp (specific heat) value to most of my resources. Not sure what to use for Food or Waste. Not positive that any of the numbers that I picked are correct.
+* Added an Info entry to the Engineer's Report to remind about checking life support supplies
+* Fixed a bug where female Kerbals were not being given supplies when going on EVA
+* Disabled my tech tree changes for now. Not sure if they are needed anymore.
+* Removed the workaround for the infinitely zooming parts bug in the VAB/SPH
+* Changed to use the new greater than checks available for ModuleManager scripts
+* Only makes stock parts available for making part test contracts.
+* Only changes the default EC amount for stock parts.
+* Disabled the Community Tech Tree compatibility config. I do not use CTT (yet), so I need someone to look it over and tell me where they think the parts should go.
+* Fixed missing brackets in AddResources.
+* Adds EC to command pods instead of overwriting the default amount.
+* Fetches sea level pressure instead of using Earth's, in case someone mods it.
+
 ## Release v0.10.2
 Changes
 * Updated for KSP 0.90
