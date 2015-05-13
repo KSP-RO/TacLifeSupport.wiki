@@ -5,7 +5,8 @@
 > _**Requires [Module Manager](http://forum.kerbalspaceprogram.com/threads/55219) from sarbian, originally created by ialdabaoth.**_
 
 Curse: http://www.curse.com/ksp-mods/kerbal/221022-tac-life-support  
-Alternate: http://github.com/taraniselsu/TacLifeSupport/releases/latest
+KerbalStuff: https://kerbalstuff.com/mod/733/TAC%20Life%20Support  
+Github: http://github.com/taraniselsu/TacLifeSupport/releases/latest
 
 _**Warning: I recommend a full delete and reinstall when upgrading from v0.9.1 and before.**_
 
