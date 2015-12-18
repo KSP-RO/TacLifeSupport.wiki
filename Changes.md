@@ -1,3 +1,11 @@
+## Release v0.11.2.1
+Changes
+* Built for KSP 1.0.5
+* Shows the Life Support Monitoring window in the Tracking Station [thanks Henry!]
+* Sorts the Life Support Monitoring window by who's going to run out of resources first, though the active vessel is still always listed first. [thanks Henry!]
+* Times shown now show the number of years instead of a huge number of days.
+* Fixes for better compatibility with RealFuel: no longer patches RF tanks, and converters no longer force_activate() [thanks NathanKell and Thomas!]
+
 ## Release v0.11.1.20
 Changes
 * Updated for 1.0.2. No changes needed.
