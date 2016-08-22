@@ -2,15 +2,15 @@
 
 > ### _Important!_
 > _**Make sure you backup your save before installing this mod. I take no responsibility for anything that might go wrong. This mod intentionally kills Kerbals. Be aware.**_  
-> _**Requires [Module Manager](http://forum.kerbalspaceprogram.com/threads/55219) from sarbian, originally created by ialdabaoth.**_
+> _**Requires [Module Manager](http://forum.kerbalspaceprogram.com/index.php?/topic/50533-113) from sarbian, originally created by ialdabaoth.**_
 
 https://github.com/KSP-RO/TacLifeSupport/releases/latest
 
 _**Warning: I recommend a full delete and reinstall when upgrading from v0.9.1 and before.**_
 
-Please read the [Installation Tutorial](https://github.com/taraniselsu/TacLifeSupport/wiki/Tutorial#installation-tutorial).  Need some [help](Help)?
+Please read the [Installation Tutorial](https://github.com/KSP-RO/TacLifeSupport/wiki/Tutorial#installation-tutorial).  Need some [help](Help)?
 
-Source code available on [GitHub](https://github.com/taraniselsu/TacLifeSupport).  
+Source code available on [GitHub](https://github.com/KSP-RO/TacLifeSupport).  
 License: [CC BY-NC-SA 3.0](https://raw.githubusercontent.com/taraniselsu/TacFuelBalancer/master/LICENSE.txt)
 
 
