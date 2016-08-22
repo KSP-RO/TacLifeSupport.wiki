@@ -16,7 +16,7 @@ Available on the [Download](Download) page. Read about the [recent changes](Chan
 See the new [Tutorials](Tutorial) and [Help](Help) pages
 
 ## Forum
-See the [thread](http://forum.kerbalspaceprogram.com/threads/40667) on Squad's forums.
+See the [thread](http://forum.kerbalspaceprogram.com/index.php?/topic/139589-113) on Squad's forums.
 
 ## License
 [CC BY-NC-SA 3.0](https://raw.githubusercontent.com/taraniselsu/TacFuelBalancer/master/LICENSE.txt)
