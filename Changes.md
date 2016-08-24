@@ -1,3 +1,13 @@
+## Release v0.12.3.0
+* Added VAB/SPH Editor Category for TAC LS parts. https://github.com/KSP-RO/TacLifeSupport/issues/32
+* Added support for Stock Application Launcher Icons (also still supports blizzy Tollbar if that mod is installed), setting in the settings menu at the SpaceCenter can change this. https://github.com/KSP-RO/TacLifeSupport/issues/31	
+* Realism Overhaul compatibility fix, moved the LifeSupport.cfg file from the PluginData folder to the TacLifeSupport folder. This allows RO to use Module Manager to change these values. Moved user config and settings values into the persistent save file. This is to reduce the amount of updates on this file. As each time it is updated Module Manager will
+now rebuild its cache. https://github.com/KSP-RO/TacLifeSupport/issues/5
+* Removed log spam. https://github.com/KSP-RO/TacLifeSupport/issues/27
+* Fix DeepFreeze integration. https://github.com/JPLRepo/DeepFreeze/issues/58	
+* Copied across the old Wiki to new Repository. https://github.com/KSP-RO/TacLifeSupport/wiki
+* Internal Code Deployment automation, fixes and changes.
+
 ## Release v0.11.2.1
 Changes
 * Built for KSP 1.0.5
