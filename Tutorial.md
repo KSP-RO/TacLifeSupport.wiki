@@ -5,8 +5,8 @@ This tutorial will walk you through installing the TAC Life Support mod and sett
 > ### _Important!_
 > _**Make sure you backup your save before installing this mod. I take no responsibility for anything that might go wrong. This mod intentionally kills Kerbals. Be aware.**_  
 > _**Requires [Module Manager](http://forum.kerbalspaceprogram.com/threads/55219) from sarbian, originally created by ialdabaoth.**_
-> _**Requires [Community Resource Pack](http://forum.kerbalspaceprogram.com/index.php?/topic/83007-113) by RoverDude.
-> _**Both of these are included in the distribution Zip file.
+> _**Requires [Community Resource Pack](http://forum.kerbalspaceprogram.com/index.php?/topic/83007-113) by RoverDude.**_
+> _**Both of these are included in the distribution Zip file.**_
 
 
 1. Find the directory where you installed Kerbal Space Program, which I will call {KSP}.
