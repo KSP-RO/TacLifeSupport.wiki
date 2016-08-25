@@ -8,6 +8,22 @@ now rebuild its cache. https://github.com/KSP-RO/TacLifeSupport/issues/5
 * Copied across the old Wiki to new Repository. https://github.com/KSP-RO/TacLifeSupport/wiki
 * Internal Code Deployment automation, fixes and changes.
 
+## v0.12.2
+* Recompiled for KSP 1.1.3
+* Updated bundled dependencies
+* Made a few texture references consistent
+
+##v0.12.1 
+* Fixed "Release/Release/GameData/..." in the .zip, so it's not so ugly. Mod name and version are reflected in the .zip file too. What a concept! If the mod is already working fine for you, this update is unnecessary.
+
+##v0.12.0
+* Added TMS retextures as standard - thanks @TMS
+* Integrated DeepFreeze compatibility - thanks @JPLRepo
+* Updated part files with search tags
+* Updated version and licensing files
+
+##v0.11.3 - KSP 1.1.2 update - Many thanks @WaylandSmith and @James3838 for update code. 
+
 ## Release v0.11.2.1
 Changes
 * Built for KSP 1.0.5
