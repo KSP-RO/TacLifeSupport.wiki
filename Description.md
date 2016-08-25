@@ -22,6 +22,7 @@
 - It tries to warn when resources are low and again when resources run out. No guarantees.
 - Be careful when using time warping. It tries to stop time warp when resources are low or run out, but it may not stop fast enough, especially when at high time warp speeds.
 - Kerbals do require resources when their vessel is not active, and they can die if you leave them alone for too long.
+- You can change the Settings at the SpaceCenter to not Kill your Kerbals if you so desire.
 
 # Parts
 ### Packaged with the mod
