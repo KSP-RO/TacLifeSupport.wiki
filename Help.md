@@ -1,6 +1,6 @@
 If you are running into any issues with TAC Life Support, or Kerbal Space Program is crashing, please read the following:
 
-_["Help me, help you."](http://www.youtube.com/watch?v=AGt5f70K02Q#t=23)_
+_["Help me, help you."](https://www.youtube.com/watch?v=l1B1_jQnlFk#t=56)_
 
 Also read the [[Official] How To Get Support](http://forum.kerbalspaceprogram.com/threads/92229) on the forums.
 
