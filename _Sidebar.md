@@ -2,7 +2,6 @@
 [Description](Description)  
 [FAQ](FAQ)  
 [Tutorial](Tutorial)  
-[Download](Download)  
-[News](News)  
+[Download](Download)   
 [Changes](Changes)  
 [Help](Help)
