@@ -34,8 +34,8 @@
 - [TACLS Declutter by somnambulist](http://forum.kerbalspaceprogram.com/threads/40667?p=1519118&viewfull=1#post1519118) -- cuts the part list down to two tweakable, resizable containers.
 
 ### Parts made by others
-- eggrobin made [an Electrolyser and a Fuel Cell part](http://forum.kerbalspaceprogram.com/threads/40667?p=852345&viewfull=1#post852345)
-- [Talisar's "Spherical and Toridal Tank Pack"](http://forum.kerbalspaceprogram.com/threads/30673)
+- [Talisar's "Spherical and Toridal Tank Pack - Continued by Taniwha"](http://forum.kerbalspaceprogram.com/index.php?/topic/116849-112)
+### These are older - may not work
 - [Somnambulic Aerospace -- Life Support Parts](http://forum.kerbalspaceprogram.com/threads/66479)
 - [mossman's Brass Moustache Industrial supply -- Air and Water filter parts](http://forum.kerbalspaceprogram.com/threads/69212)
 - [Universal Storage](http://forum.kerbalspaceprogram.com/threads/75129) by New Horizons and Strana Mechty Engineering
@@ -43,19 +43,14 @@
 - [R.R. Dynamics Inc. TAC containers](http://forum.kerbalspaceprogram.com/threads/85147) by Sentmassen
 
 ### Greenhouses
-- [BioMass - Renewable Bio Fuel Modules](http://forum.kerbalspaceprogram.com/threads/53009)
-- [USI Kolonization Systems (MKS/OKS)](http://forum.kerbalspaceprogram.com/threads/79588)
-- [MunSeeker Greenhouses](http://forum.kerbalspaceprogram.com/threads/84246)
-- ? I know that I am missing a lot...
-
-### In-situ resource gathering
-- [USI Kolonization Systems (MKS/OKS)](http://forum.kerbalspaceprogram.com/threads/79588)
-- ?
+- [BioMass Continued - Renewable Bio Fuel Modules](http://forum.kerbalspaceprogram.com/index.php?/topic/140327-112)
+- [Solyent](http://forum.kerbalspaceprogram.com/index.php?/topic/112127-105)
+- [MunSeeker Greenhouses](http://forum.kerbalspaceprogram.com/index.php?/topic/76071-113)
 
 ### Other mods to use with TAC Life Support
-- [ModularFuelTanks (MFT)](http://forum.kerbalspaceprogram.com/threads/64117) or [RealFuels](http://forum.kerbalspaceprogram.com/threads/64118) - both allow resizing resource amounts within parts, so you could make a part that is 80% Food/10% Water/10% Oxygen or whatever.
-- [TweakScale](http://forum.kerbalspaceprogram.com/threads/80234) - allows you to resize the parts.
-- [Procedural Parts](http://forum.kerbalspaceprogram.com/threads/70676) - has parts that you can make any size you want.
+- [ModularFuelTanks (MFT)](http://forum.kerbalspaceprogram.com/index.php?/topic/58235-112) or [RealFuels](http://forum.kerbalspaceprogram.com/index.php?/topic/58236-113) - both allow resizing resource amounts within parts, so you could make a part that is 80% Food/10% Water/10% Oxygen or whatever.
+- [TweakScale](http://forum.kerbalspaceprogram.com/index.php?/topic/101540-113) - allows you to resize the parts.
+- [Procedural Parts](http://forum.kerbalspaceprogram.com/index.php?/topic/96402-113) - has parts that you can make any size you want.
 
 
 *If you made something, or know of something, that you would like listed above, please contact me.
@@ -64,5 +59,5 @@ There are no restrictions on making parts that contain the resources or the recy
   
   
 ##### Note 1
-The Life Support Monitoring window does not account for recycling. The time remaining only reflects the resources that were on the vessel the last time it was loaded. It is not necessary for you to switch to the vessel to make the recyclers work, they will catch up the next time you do. For now, you will need to mentally keep track of when the resources would actually run out, or use the [Kerbal Alarm Clock](http://forum.kerbalspaceprogram.com/threads/24786) by TriggerAu and set an alarm.
-I also highly recommend the [KSP Alternate Resource Panel](http://forum.kerbalspaceprogram.com/threads/60227), also by TriggerAu, it can calculate the current net consumption rate and show the time remaining.
+The Life Support Monitoring window does not account for recycling. The time remaining only reflects the resources that were on the vessel the last time it was loaded. It is not necessary for you to switch to the vessel to make the recyclers work, they will catch up the next time you do. For now, you will need to mentally keep track of when the resources would actually run out, or use the [Kerbal Alarm Clock](http://forum.kerbalspaceprogram.com/index.php?/topic/22809-11x) by TriggerAu and set an alarm.
+We also highly recommend the [KSP Alternate Resource Panel](http://forum.kerbalspaceprogram.com/index.php?/topic/54876-11x), also by TriggerAu, it can calculate the current net consumption rate and show the time remaining.
