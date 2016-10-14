@@ -1,4 +1,4 @@
-## Release v0.12.4.0
+## Release v0.12.5.0
 * Re-compiled for KSP 1.2 with necessary changes (will not work on earlier versions of KSP).
 * Some performance and garbage clean-up in the codebase (a further cleanup performance improvement code review is still required).    
 * Support for different life support settings per save game, and also support MM override by Realism Overhaul for start of new games.
