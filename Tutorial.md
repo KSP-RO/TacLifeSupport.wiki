@@ -31,19 +31,13 @@ This tutorial will walk you through installing the TAC Life Support mod and sett
   {KSP}/GameData/ThunderAerospace/TacLifeSupportMFT  
   {KSP}/GameData/ThunderAerospace/TacLifeSupportRecyclers
 
-  and the TacLifeSupport.dll should be in the {KSP}/GameData/ThunderAerospace/TacLifeSupport directory.
+  and the TacLifeSupport.dll should be in the {KSP}/GameData/ThunderAerospace/TacLifeSupport/Plugins directory.
 
-6. If you have not already installed [Module Manager](http://forum.kerbalspaceprogram.com/threads/55219), do so now.
+6. Run Kerbal Space Program.
 
-7. If you want to use this with blizzy78's [Toolbar](http://forum.kerbalspaceprogram.com/threads/60863) and you have not installed it yet, do so now. Not required, but if you have it, the icon will be added to the toolbar instead of being by itself.
+7. A difficulty settings window is available for a new game via the Difficulty Settings button. This is where you can disable the mod for that particular save, or you can disable crew respawn so that Kerbals that die stay dead. These settings can be changed in-game by selecting "Settings" - "Difficulty"  from the in-game Pause Menu at the Space Center.
 
-8. Run Kerbal Space Program.
-
-9. A settings window will pop up in the Space Center scene the first time that you load a save, either a new one or an existing one started before installing this mod. This is where you can disable the mod for that particular save, or you can disable crew respawn so that Kerbals that die stay dead. This window will always be accessible from the Space Center scene.
-
-10. If you installed the Toolbar, you will need to add the TAC Life Support button to the toolbar in each scene.
-
-11. Profit!
+8. Profit!
 
 # Build Tutorial
 Under construction...
