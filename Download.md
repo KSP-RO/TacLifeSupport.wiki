@@ -4,7 +4,11 @@
 > _**Make sure you backup your save before installing this mod. I take no responsibility for anything that might go wrong. This mod intentionally kills Kerbals. Be aware.**_  
 > _**Requires [Module Manager](http://forum.kerbalspaceprogram.com/index.php?/topic/50533-113) from sarbian, originally created by ialdabaoth.**_
 
+Latest Release Version:
 [**DOWNLOAD FROM HERE**](https://github.com/KSP-RO/TacLifeSupport/releases/latest)
+
+Latest Development Versions:
+[**DEVELOPMENT DOWNLOAD FROM HERE**](https://github.com/KSP-RO/TacLifeSupport/releases)
 
 _**Warning: I recommend a full delete and reinstall when upgrading from v0.9.1 and before.**_
 
