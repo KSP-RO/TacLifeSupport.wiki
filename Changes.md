@@ -1,5 +1,55 @@
-## Release v0.12.6.0
-## In this release due to internal changes all vessels will appear as PreLaunch after upgrading on existing saves. All you have to do is switch to each vessel for TACLS to update and start tracking them again. Sorry about that but couldn't be avoided.  
+## Release v0.13.2   
+Fix Null Reference errors for probe vessels.   
+
+## Release v0.13.1   
+Update for KSP 1.3.   
+Localization support added. All languages in English for now. Other Language contributions welcome! :)   
+Unloaded Vessel Resource processing. TAC LS now processes Life Support resources for unloaded vessels.   
+Fix Issue with Electric Charge not being calculated and reported correctly.   
+Now checks if vessel is on or above a body that has an atmosphere that contains oxygen and allows the windows to be opened, or vents opened (if enough EC) to use the air from the atmosphere instead of on-board Oxygen.   
+Fix Issue with Electric Charge - Opening the Windows in Atmosphere option and show this in the UI.   
+Include Electricity readout for PreLaunch vessels (as they still consume EC for non TAC-LS reasons.   
+Fix App Launcher Icon colour showing correct overall status of vessels.   
+More performance tweaks and improvements under the hood.   
+Removed pop-up at KSC for new games advising where Settings are. (People should know where they are by now).   
+Fix Settings being reset when clicking Custom difficulty option.   
+Fix Life Support Parts showing in Utilities category when Community Category Kit is installed.   
+Update to latest Community Category Kit and Community Resource Kit.	   
+
+## Release v0.13.0   
+Fix Rescue kerbal for kerbals on the ground due to contracts system not being loaded in time.   
+Change Water purifier Water output rate to match water usage rates so as to avoid positive water scenario.   
+Fix issue with Low Electricity Warning at high warp rate.   
+
+## Release v0.12.9   
+Fix Rescue kerbal checking where contract only contains kerbal's first name.   
+Fix when Rescue contracts cancelled. Untrack Kerbals on Rescue contracts if the contract is cancelled.   
+When a Kerbal that is in an External Command Seat leaves that seat TAC LS will now fill up their EVA life support resources from the vessel the command seat is a part of and leave behind any waste resources in the vessel.   
+Changed Converter parts to have a bonus base of 1 and specialist efficiency factor of 0.5. This should make the values more what they should be.   
+
+## Release v0.12.8   
+Round all part costs off & Fix syntax 2.75m Sabatier #62   
+Fix TACLS and CCK part category filters. There can be only one. #66   
+Cater for Life support values being changed in settings to correctly apply/adjust EVA kerbals. #69   
+Changed handling of rescue kerbals to support kerbals that are already on EVA (not in a part). Rescue kerbals will not not consume resources until their vessel is Owned by the player. This occurs when the player switches to them or they come within loaded range of the active vessel (2.2km). #63   
+Show an info string in flight view for the mini-settings as the player cannot change them in flight view and they are disabled.   
+Remove tracking for lost vessel (through docking or destruction). #70   
+Nerfed Specialist Bonuses for all converters. #71   
+Added EC consumption for EVA kerbal lights (can be changed in the Settings menu). #67   
+
+## Release v0.12.7   
+Removed tracking of vessels that did have crew but now don't. - no more empty vessels being tracked.   
+Added conversionRate field to TACGenericConverter. This is an optional field and defaults to a value of 1. Back by popular demand, this is to support numerous requests to add this feature back into to this module as it was removed when the module was changed to stock in v0.12.5. If you specify this field in your converter config file the value must be greater than zero (or it sets it back to the default) and can be any decimal value. Whatever value you specify will be used as a multiplier against all INPUT, OUTPUT and REQUIREMENTS config nodes and their specified resources.   
+Tweak to EVA pack resources when Kerbal EVAs from regular vessel vs a Recovery Contract Vessel.   
+Fixed CrewType tracking.   
+Finally fixed Rescue Kerbal vessel.kerbal tracking.   
+Updated Community Resource Pack to version 0.6.3.   
+Updated Community Category Kit to 1.2.0.   
+Remove requirement for RSTKSPGameEvents dll dependency. Changed to leverage 1.2.2 GameEvents extensions.   
+If DeepFreeze mod is also installed Vessel Info UI window will show Totals for both Frozen and Unfrozen kerbals.      
+
+## Release v0.12.6.0   
+In this release due to internal changes all vessels will appear as PreLaunch after upgrading on existing saves. All you have to do is switch to each vessel for TACLS to update and start tracking them again. Sorry about that but couldn't be avoided.  
 * Fix PreLaunch Vessel handling. Any vessel that is PreLaunch will display as such and will not consume resources (with the exception of ElectricCharge),however, TACLS will not track EC drain for a PreLaunch vessel so it is possible if you leave a vessel on the pad with no EC generation that immediately on launch TACLS will see the vessel as having no EC available. https://github.com/KSP-RO/TacLifeSupport/issues/50
 * Fixed [UNKNOWN] vessel type showing for vessels in the UI.
 * Fixed Vessel list not showing the active vessel at the top of the list when switching between vessels. https://github.com/KSP-RO/TacLifeSupport/issues/51
