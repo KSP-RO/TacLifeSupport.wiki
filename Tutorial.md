@@ -20,11 +20,13 @@ This tutorial will walk you through installing the TAC Life Support mod and sett
   {KSP}/GameData/ThunderAerospace/TacLifeSupportMFT  
   {KSP}/GameData/ThunderAerospace/TacLifeSupportRecyclers  
   etc.
+Also Delete [KSP]/GameData/REPOSoftTech/BackgroundResources folder (only this folder).
 
 4. Download the [latest release](Download). The file should be named TacLifeSupport_{version}.zip where {version} is the version number, like TacLifeSupport_0.8.0.4.zip.
 
 5. Extract the zip file that you downloaded in step 4 either: (a) directly into the {KSP} directory, or (b) to some other directory and copy the GameData directory from there to your {KSP} directory.  
   When you are done, you should have the following directories:  
+  [KSP]/GameData/REPOsoftTech/BackgroundResources  
   {KSP}/GameData/ThunderAerospace/TacLifeSupport  
   {KSP}/GameData/ThunderAerospace/TacLifeSupportContainers  
   {KSP}/GameData/ThunderAerospace/TacLifeSupportHexCans  
@@ -35,7 +37,7 @@ This tutorial will walk you through installing the TAC Life Support mod and sett
 
 6. Run Kerbal Space Program.
 
-7. A difficulty settings window is available for a new game via the Difficulty Settings button. This is where you can disable the mod for that particular save, or you can disable crew respawn so that Kerbals that die stay dead. These settings can be changed in-game by selecting "Settings" - "Difficulty"  from the in-game Pause Menu at the Space Center.
+7. A difficulty settings window is available for a new game via the in-game Difficulty Settings button. This is where you can disable the mod for that particular save, or you can disable crew respawn so that Kerbals that die stay dead. These settings can be changed in-game by selecting "Settings" - "Difficulty"  from the in-game Pause Menu at the Space Center.
 
 8. Profit!
 
