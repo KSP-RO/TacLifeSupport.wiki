@@ -1,3 +1,21 @@
+## Release V0.13.9
+
+Add Life Support to kerbals wearing the Making History suits.
+Update the included Module Manager version to the correct one.
+
+## Release V0.13.8
+
+Re-compile for KSP 1.4.1.
+
+## Release v0.13.7 Dev - was a develop release
+
+Fix issue where if CCK is not installed TAC LS parts not showing in Editors.
+Fix issues with EC consumption - Correct delta time check and not recording last EC usage when EC runs out resulting in never ending shortage in both scenario where window can be open and cannot.	
+
+## Release v0.13.6
+
+Re-Compile for KSP 1.3.1
+
 ## Release v0.13.5
 
 Caches, produces and consumes Life Support resources on Unloaded vessels and provides a buffer for high time warp.   
