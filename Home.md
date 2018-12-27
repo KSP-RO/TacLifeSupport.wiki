@@ -16,7 +16,7 @@ Available on the [Download](Download) page. Read about the [recent changes](Chan
 See the new [Tutorials](Tutorial) and [Help](Help) pages
 
 ## Forum
-See the [thread](http://forum.kerbalspaceprogram.com/index.php?/topic/146465-12-tac-life-support-v0125-release-14th-oct-2016/) on Squad's forums.
+See the [thread](https://forum.kerbalspaceprogram.com/index.php?/topic/146465-15x-tac-life-support) on Squad's forums.
 
 ## License
 [CC BY-NC-SA 3.0](https://raw.githubusercontent.com/taraniselsu/TacFuelBalancer/master/LICENSE.txt)
