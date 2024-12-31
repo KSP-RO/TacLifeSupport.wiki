@@ -1,4 +1,6 @@
-# Welcome to the Thunder Aerospace Corporation (TAC) Life Support wiki
+# Welcome to the Thunder Aerospace Corporation Life Support (TACLS) wiki
+
+Note for RP-1 Players: [Kerbalism](https://github.com/Kerbalism/Kerbalism) and the [RO Config for Kerbalism](https://github.com/KSP-RO/ROKerbalism) are highly recommended for you to use instead of TACLS. However, TACLS is still compatible with RealismOverhaul alone if you are not playing with RP-1.
 
 ## Features
 - Kerbals require resources to survive, whether in a vessel or on EVA: Food, Water, Oxygen, Electricity (for air quality and climate control)
